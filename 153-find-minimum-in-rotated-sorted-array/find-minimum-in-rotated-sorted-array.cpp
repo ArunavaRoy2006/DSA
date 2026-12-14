@@ -12,9 +12,6 @@ public:
         else{
             high=mid;
         }
-        if(high==low+1){
-            break;
-        }
        } 
        ans=min(nums[low],nums[high]);
        return ans;
