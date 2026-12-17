@@ -1,6 +1,6 @@
 long long summ(vector<int>& arr,int mid){
     long long suum=0;
-    long long n=arr.size();
+    int n=arr.size();
     for(long long i=0;i<n;i++){
         suum = suum + (arr[i] + mid-1) / mid;   // formula for ceiling (dont question it)
     }
