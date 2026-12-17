@@ -2,7 +2,7 @@ int summ(vector<int>& arr,int mid){
     int suum=0;
     int n=arr.size();
     for(int i=0;i<n;i++){
-        suum = suum + (arr[i] + mid - 1) / mid;
+        suum = suum + (arr[i] + mid-1) / mid;
     }
     return suum;
 }
