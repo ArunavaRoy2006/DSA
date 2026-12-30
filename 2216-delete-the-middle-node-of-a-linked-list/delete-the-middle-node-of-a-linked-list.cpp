@@ -13,13 +13,14 @@ public:
     ListNode* deleteMiddle(ListNode* head) {
         ListNode* temp=head;
         int cnt=0;
+        if (head->next == nullptr) {
+            return nullptr;
+        }
         while(temp!=NULL){
             cnt++;
             temp=temp->next;
         }
-        if(cnt==1) {
-            return 0;;
-        }
+        
         int mid=(cnt/2)+1;
         temp=head;
         ListNode* prev=NULL;
